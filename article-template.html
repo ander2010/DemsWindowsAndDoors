@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<!--
+═══════════════════════════════════════════════════════════
+  ARTICLE TEMPLATE — DEM Remodeling Group
+  ─────────────────────────────────────────────────────────
+  HOW TO PUBLISH A NEW ARTICLE:
+
+  STEP 1 — Copy this file
+    Duplicate this file and rename it with the article slug.
+    Example: impact-windows-cost-miami-2025.html
+
+  STEP 2 — Fill in the HEAD section
+    Replace every ← EDIT THIS → placeholder below.
+
+  STEP 3 — Write the article body
+    Edit the content inside <article class="article-content">.
+    Use the heading/paragraph structure already provided.
+
+  STEP 4 — Upload the image
+    Put the article image in the images/ folder.
+    Name example: blog-impact-windows-cost.jpg
+
+  STEP 5 — Update blog-data.json
+    Add a new entry at the TOP of the array:
+    {
+      "slug":           "impact-windows-cost-miami-2025",
+      "file":           "impact-windows-cost-miami-2025.html",
+      "title_en":       "Your Article Title in English",
+      "title_es":       "Título del artículo en español",
+      "description_en": "Short description in English (150–160 chars)",
+      "description_es": "Descripción corta en español (150–160 chars)",
+      "image":          "blog-impact-windows-cost.jpg",
+      "date":           "2025-04-19",
+      "category":       "impact-windows",
+      "category_en":    "Impact Windows",
+      "category_es":    "Ventanas de Impacto",
+      "author":         "DEM Remodeling Group",
+      "featured":       false,
+      "read_time":      5
+    }
+
+    Categories available:
+      "impact-windows"  → Impact Windows / Ventanas de Impacto
+      "impact-doors"    → Impact Doors   / Puertas de Impacto
+      "remodeling"      → Remodeling     / Remodelación
+      "tips"            → Tips & Guides  / Consejos y Guías
+
+  STEP 6 — Upload both files to your web server
+    Upload:  your-article-name.html
+    Update:  blog-data.json (with the new entry added)
+
+  That's it — the article now appears automatically in blog.html.
+═══════════════════════════════════════════════════════════
+-->
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- ══ SEO — EDIT THESE ══ -->
+<title>← Article Title Here | DEM Remodeling Group</title><!-- ← EDIT THIS -->
+<meta name="description" content="← Write a 150–160 character description of the article here. Include your main keyword."><!-- ← EDIT THIS -->
+<meta name="author" content="DEM Remodeling Group">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://demwindowsanddoors.com/your-article-slug.html"><!-- ← EDIT THIS -->
+
+<!-- ══ OPEN GRAPH ══ -->
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://demwindowsanddoors.com/your-article-slug.html"><!-- ← EDIT THIS -->
+<meta property="og:title" content="← Article Title Here | DEM Remodeling Group"><!-- ← EDIT THIS -->
+<meta property="og:description" content="← Same as meta description above."><!-- ← EDIT THIS -->
+<meta property="og:image" content="https://demwindowsanddoors.com/images/your-image.jpg"><!-- ← EDIT THIS -->
+<meta property="og:site_name" content="DEM Remodeling Group">
+<meta property="article:author" content="DEM Remodeling Group">
+<meta property="article:published_time" content="2025-04-19"><!-- ← EDIT THIS: ISO date -->
+
+<!-- ══ TWITTER CARD ══ -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="← Article Title"><!-- ← EDIT THIS -->
+<meta name="twitter:description" content="← Short description."><!-- ← EDIT THIS -->
+<meta name="twitter:image" content="https://demwindowsanddoors.com/images/your-image.jpg"><!-- ← EDIT THIS -->
+
+<!-- ══ HREFLANG ══ -->
+<link rel="alternate" hreflang="en" href="https://demwindowsanddoors.com/your-article-slug.html"><!-- ← EDIT THIS -->
+<link rel="alternate" hreflang="es" href="https://demwindowsanddoors.com/your-article-slug.html?lang=es"><!-- ← EDIT THIS -->
+<link rel="alternate" hreflang="x-default" href="https://demwindowsanddoors.com/your-article-slug.html"><!-- ← EDIT THIS -->
+
+<!-- ══ SCHEMA: BlogPosting ══ -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "← Article Title Here",
+  "description": "← Meta description here",
+  "image": "https://demwindowsanddoors.com/images/your-image.jpg",
+  "datePublished": "2025-04-19",
+  "dateModified": "2025-04-19",
+  "author": {
+    "@type": "Organization",
+    "name": "DEM Remodeling Group",
+    "url": "https://demwindowsanddoors.com"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "DEM Remodeling Group",
+    "logo": { "@type": "ImageObject", "url": "https://demwindowsanddoors.com/images/logo.png" }
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://demwindowsanddoors.com/your-article-slug.html"
+  },
+  "keywords": "impact windows Miami, ← add more keywords",
+  "articleSection": "Impact Windows"
+}
+</script>
+
+<!-- ══ BREADCRUMB SCHEMA ══ -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "Home",  "item": "https://demwindowsanddoors.com/" },
+    { "@type": "ListItem", "position": 2, "name": "Blog",  "item": "https://demwindowsanddoors.com/blog.html" },
+    { "@type": "ListItem", "position": 3, "name": "← Article Title", "item": "https://demwindowsanddoors.com/your-article-slug.html" }
+  ]
+}
+</script>
+
+<!-- ══ FONTS ══ -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700&family=Source+Sans+3:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/blog.css">
+</head>
+<body>
+
+<a href="#main-content" class="skip-nav">Skip to main content</a>
+
+<!-- ════ NAVBAR ════ -->
+<header id="navbar">
+  <nav class="nav-inner" role="navigation" aria-label="Main navigation">
+    <a href="index.html" class="nav-logo" aria-label="DEM Remodeling Group — Home">
+      <img src="images/logo.jpg" alt="DEM Remodeling Group logo" width="120" height="48">
+    </a>
+    <ul class="nav-links" id="nav-links" role="list">
+      <li><a href="index.html#servicios">Services</a></li>
+      <li><a href="index.html#nosotros">About</a></li>
+      <li><a href="blog.html" class="nav-active">Blog</a></li>
+      <li><a href="index.html#contacto" class="nav-cta">Free Quote</a></li>
+    </ul>
+    <div class="nav-right">
+      <div class="lang-switch" role="navigation" aria-label="Language selector">
+        <button class="lang-btn active" data-lang="en" aria-pressed="true" aria-label="English">EN</button>
+        <span class="lang-sep" aria-hidden="true">/</span>
+        <button class="lang-btn" data-lang="es" aria-pressed="false" aria-label="Español">ES</button>
+      </div>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav-links">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+</header>
+
+<main id="main-content">
+
+  <!-- ════ ARTICLE HERO ════ -->
+  <section class="article-hero">
+    <!-- Background image (same as blog card image) -->
+    <img
+      class="article-hero-bg"
+      src="images/your-image.jpg"<!-- ← EDIT THIS -->
+      alt=""
+      aria-hidden="true"
+      width="1280"
+      height="480"
+      loading="eager">
+
+    <div class="article-hero-content">
+      <!-- Breadcrumb -->
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <ol role="list">
+          <li><a href="index.html">Home</a></li>
+          <li aria-hidden="true">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M10 6L8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z"/></svg>
+          </li>
+          <li><a href="blog.html">Blog</a></li>
+          <li aria-hidden="true">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M10 6L8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z"/></svg>
+          </li>
+          <li aria-current="page">← Category Name</li><!-- ← EDIT THIS -->
+        </ol>
+      </nav>
+
+      <!-- Category badge -->
+      <span class="card-cat" data-cat="impact-windows" style="position:static;display:inline-block;margin-bottom:.75rem;">
+        Impact Windows<!-- ← EDIT THIS: match category -->
+      </span>
+
+      <h1>← Your Full Article Title Here</h1><!-- ← EDIT THIS -->
+
+      <div class="article-meta">
+        <span class="article-meta-item">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zm.01 18c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8zm.5-13H11v6l5.25 3.15.75-1.23-4.5-2.67V7z"/></svg>
+          5 min read<!-- ← EDIT THIS: estimate reading time -->
+        </span>
+        <span class="article-meta-item">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M9 11H7v2h2v-2zm4 0h-2v2h2v-2zm4 0h-2v2h2v-2zm2-7h-1V2h-2v2H8V2H6v2H5c-1.11 0-1.99.9-1.99 2L3 20c0 1.1.89 2 2 2h14c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 16H5V9h14v11z"/></svg>
+          April 19, 2025<!-- ← EDIT THIS: publication date -->
+        </span>
+        <span class="article-meta-item">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg>
+          DEM Remodeling Group
+        </span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════ ARTICLE BODY ════ -->
+  <div class="article-body-wrap">
+
+    <!-- ── MAIN CONTENT ── -->
+    <article class="article-content" id="article-content">
+
+      <!--
+        WRITE YOUR ARTICLE CONTENT BELOW.
+        Use <h2> for main sections, <h3> for subsections.
+        Use <p> for paragraphs, <ul><li> for bullet lists.
+        Keep paragraphs short (3–4 sentences max) for readability.
+      -->
+
+      <p>← Write your introduction paragraph here. State the main topic and why it matters to Miami homeowners.</p>
+
+      <h2>← First Section Heading</h2>
+      <p>← Write your first section content here. Aim for 3–5 paragraphs per section for SEO depth.</p>
+      <p>← Continue the section with supporting details, examples, or data relevant to Miami-Dade homeowners.</p>
+
+      <ul>
+        <li>← Key point or benefit #1</li>
+        <li>← Key point or benefit #2</li>
+        <li>← Key point or benefit #3</li>
+        <li>← Key point or benefit #4</li>
+      </ul>
+
+      <h2>← Second Section Heading</h2>
+      <p>← Write second section content. Include local context (Miami-Dade, Broward, Florida building code) where relevant for SEO.</p>
+
+      <blockquote>
+        <p>← Use a blockquote for an important stat, fact, or highlight.</p>
+      </blockquote>
+
+      <h2>← Third Section Heading</h2>
+      <p>← Continue with more helpful information for your reader.</p>
+
+      <div class="info-box">
+        <p><strong>← Pro Tip:</strong> ← Write a helpful tip or important note here that adds value for the reader.</p>
+      </div>
+
+      <h2>← FAQ Section (good for SEO)</h2>
+
+      <h3>← Frequently asked question #1?</h3>
+      <p>← Answer to question 1.</p>
+
+      <h3>← Frequently asked question #2?</h3>
+      <p>← Answer to question 2.</p>
+
+      <h2>← Conclusion</h2>
+      <p>← Write a 2–3 sentence conclusion summarizing the key takeaways for the reader.</p>
+      <p>← End with a call to action: invite them to request a free quote or call DEM Remodeling Group.</p>
+
+      <!-- ── ARTICLE CTA ── -->
+      <div style="margin-top:2.5rem;padding:2rem;background:var(--cream);border:1px solid var(--border);border-radius:var(--radius);text-align:center;">
+        <p style="font-family:var(--fd);font-size:1.1rem;font-weight:600;color:var(--navy);margin-bottom:.5rem;">Ready to Install Impact Windows in Miami?</p>
+        <p style="font-size:.93rem;color:var(--muted);margin-bottom:1.25rem;">Get a free, no-commitment estimate from Miami-Dade's licensed specialists.</p>
+        <a href="index.html#contacto" class="btn-primary">Get a Free Quote →</a>
+      </div>
+
+    </article>
+
+    <!-- ── SIDEBAR ── -->
+    <aside class="article-sidebar" aria-label="Article sidebar">
+
+      <!-- Quote CTA -->
+      <div class="sidebar-card sidebar-cta">
+        <p class="sidebar-card-title">Ready to Start?</p>
+        <h3>Free Quote — No Commitment</h3>
+        <p>Licensed impact window specialists serving Miami-Dade &amp; Broward County since 2009.</p>
+        <a href="index.html#contacto" class="btn-primary" style="width:100%;justify-content:center;">Get a Free Quote →</a>
+      </div>
+
+      <!-- Table of Contents (update hrefs to match your h2 ids) -->
+      <div class="sidebar-card">
+        <p class="sidebar-card-title">In This Article</p>
+        <nav aria-label="Table of contents">
+          <div class="toc-list" id="toc-list">
+            <!-- Auto-generated by blog-article.js if IDs are present on h2s -->
+            <!-- Or add manually: -->
+            <a href="#section-1" class="toc-link">← Section 1 Title</a>
+            <a href="#section-2" class="toc-link">← Section 2 Title</a>
+            <a href="#section-3" class="toc-link">← Section 3 Title</a>
+          </div>
+        </nav>
+      </div>
+
+      <!-- Contact info -->
+      <div class="sidebar-card">
+        <p class="sidebar-card-title">Contact Us</p>
+        <div style="display:flex;flex-direction:column;gap:.65rem;">
+          <a href="tel:+17282077911" style="display:flex;align-items:center;gap:.5rem;font-size:.88rem;color:var(--navy);font-weight:500;">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1-9.4 0-17-7.6-17-17 0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1L6.6 10.8z"/></svg>
+            (728) 207-7911
+          </a>
+          <a href="https://wa.me/17282077911" target="_blank" rel="noopener" style="display:flex;align-items:center;gap:.5rem;font-size:.88rem;color:#25D366;font-weight:500;">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            WhatsApp
+          </a>
+        </div>
+      </div>
+
+    </aside>
+
+  </div>
+
+  <!-- ════ BACK TO BLOG ════ -->
+  <div style="background:var(--cream);border-top:1px solid var(--border);padding:2rem 8%;text-align:center;">
+    <a href="blog.html" style="display:inline-flex;align-items:center;gap:.5rem;font-family:var(--fd);font-size:.78rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--navy);border-bottom:1px solid var(--border);padding-bottom:.3rem;transition:color .2s,border-color .2s;">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg>
+      Back to Blog
+    </a>
+  </div>
+
+</main>
+
+<!-- ════ FOOTER ════ -->
+<footer>
+  <div class="footer-top">
+    <div class="footer-brand">
+      <a href="index.html" aria-label="DEM Remodeling Group — Home">
+        <img src="images/logo.jpg" alt="DEM Remodeling Group" width="120" height="48" class="footer-logo">
+      </a>
+      <p class="footer-tagline">Impact Windows &amp; Doors<br>Miami-Dade &amp; Broward, Florida</p>
+    </div>
+    <nav class="footer-nav" aria-label="Footer services">
+      <p class="footer-nav-title">Services</p>
+      <ul role="list">
+        <li><a href="index.html#servicios">Impact Windows</a></li>
+        <li><a href="index.html#servicios">Impact Doors</a></li>
+        <li><a href="index.html#servicios">General Remodeling</a></li>
+      </ul>
+    </nav>
+    <nav class="footer-nav" aria-label="Footer company">
+      <p class="footer-nav-title">Company</p>
+      <ul role="list">
+        <li><a href="index.html#nosotros">About Us</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="index.html#faq">FAQ</a></li>
+        <li><a href="privacy.html">Privacy Policy</a></li>
+      </ul>
+    </nav>
+    <div class="footer-contact">
+      <p class="footer-nav-title">Contact</p>
+      <a href="tel:+17282077911" class="footer-contact-link">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1-9.4 0-17-7.6-17-17 0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1L6.6 10.8z"/></svg>
+        (728) 207-7911
+      </a>
+      <a href="mailto:info@demwindowsanddoors.com" class="footer-contact-link">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20 4H4C2.9 4 2 4.9 2 6v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+        info@demwindowsanddoors.com
+      </a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p class="footer-copy">© 2025 DEM Remodeling Group. All rights reserved.</p>
+    <p class="footer-lic">Florida Licensed Contractor · Miami-Dade NOA Certified</p>
+  </div>
+</footer>
+
+<a href="https://wa.me/17282077911" class="wa-float" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp">
+  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" width="28" height="28"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+</a>
+
+<!-- Minimal article page JS: navbar + mobile menu -->
+<script>
+  // Navbar scroll
+  const nb = document.getElementById('navbar');
+  if (nb) window.addEventListener('scroll', () => nb.classList.toggle('scrolled', window.scrollY > 20), { passive: true });
+  // Mobile menu
+  const tog = document.getElementById('nav-toggle');
+  const nls = document.getElementById('nav-links');
+  if (tog && nls) {
+    tog.addEventListener('click', () => {
+      const open = nls.classList.toggle('open');
+      tog.setAttribute('aria-expanded', open.toString());
+    });
+  }
+  // Language buttons (saves preference)
+  document.querySelectorAll('.lang-btn').forEach(btn => {
+    const saved = localStorage.getItem('dem-lang') || 'en';
+    if (btn.dataset.lang === saved) { btn.classList.add('active'); btn.setAttribute('aria-pressed','true'); }
+    else { btn.classList.remove('active'); btn.setAttribute('aria-pressed','false'); }
+    btn.addEventListener('click', () => {
+      document.querySelectorAll('.lang-btn').forEach(b => { b.classList.remove('active'); b.setAttribute('aria-pressed','false'); });
+      btn.classList.add('active'); btn.setAttribute('aria-pressed','true');
+      localStorage.setItem('dem-lang', btn.dataset.lang);
+    });
+  });
+  // Auto Table of Contents from h2 headings
+  const h2s = document.querySelectorAll('.article-content h2');
+  const toc = document.getElementById('toc-list');
+  if (toc && h2s.length > 0) {
+    toc.innerHTML = '';
+    h2s.forEach((h, i) => {
+      if (!h.id) h.id = 'section-' + (i + 1);
+      const a = document.createElement('a');
+      a.href = '#' + h.id;
+      a.className = 'toc-link';
+      a.textContent = h.textContent;
+      toc.appendChild(a);
+    });
+    // Highlight active section
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        const link = toc.querySelector(`a[href="#${entry.target.id}"]`);
+        if (link) link.classList.toggle('active', entry.isIntersecting);
+      });
+    }, { rootMargin: '-20% 0% -70% 0%' });
+    h2s.forEach(h => observer.observe(h));
+  }
+</script>
+</body>
+</html>

@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Privacy Policy — DEM Remodeling Group</title>
+<meta name="description" content="Privacy Policy of DEM Remodeling Group. How we collect, use, and protect your personal information.">
+<meta name="robots" content="noindex, follow">
+<link rel="canonical" href="https://demwindowsanddoors.com/privacy.html">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700&family=Source+Sans+3:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+
+<style>
+  .priv-hero {
+    min-height: 38vh;
+    background: var(--navy);
+    display: flex;
+    align-items: flex-end;
+    padding: 5rem 8% 3rem;
+    position: relative;
+    overflow: hidden;
+  }
+  .priv-hero::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: url('images/hero.jpg') center/cover no-repeat;
+    opacity: .12;
+    pointer-events: none;
+  }
+  .priv-hero-content { position: relative; z-index: 1; }
+  .priv-hero h1 {
+    font-family: var(--fd);
+    font-size: clamp(2.2rem, 5vw, 3.4rem);
+    font-weight: 700;
+    color: var(--white);
+    line-height: 1.1;
+    letter-spacing: -.02em;
+    margin-top: .5rem;
+  }
+  .priv-hero h1 em { font-style: italic; font-weight: 300; color: var(--gold); }
+  .priv-updated {
+    font-size: .75rem;
+    color: rgba(255,255,255,.4);
+    margin-top: .75rem;
+    letter-spacing: .05em;
+    font-family: var(--fb);
+  }
+
+  .priv-body {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 4.5rem clamp(1.5rem, 5vw, 2.5rem) 6rem;
+  }
+  .priv-back {
+    display: inline-flex;
+    align-items: center;
+    gap: .45rem;
+    font-family: var(--fd);
+    font-size: .75rem;
+    font-weight: 600;
+    letter-spacing: .1em;
+    text-transform: uppercase;
+    color: var(--navy);
+    border-bottom: 1px solid var(--border);
+    padding-bottom: .35rem;
+    margin-bottom: 3rem;
+    transition: color .2s, border-color .2s;
+  }
+  .priv-back:hover { color: var(--blue); border-color: var(--blue); }
+  .priv-back svg { transition: transform .2s; flex-shrink: 0; }
+  .priv-back:hover svg { transform: translateX(-3px); }
+
+  .priv-intro {
+    font-family: var(--fd);
+    font-size: clamp(1.05rem, 2vw, 1.2rem);
+    font-weight: 300;
+    line-height: 1.8;
+    color: var(--slate);
+    margin-bottom: 3rem;
+    padding-bottom: 2.5rem;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .priv-section { margin-bottom: 2.75rem; }
+  .priv-section h2 {
+    font-family: var(--fd);
+    font-size: clamp(1.1rem, 2.2vw, 1.4rem);
+    font-weight: 600;
+    color: var(--navy);
+    margin-bottom: .85rem;
+    line-height: 1.2;
+  }
+  .priv-section h2 em { font-style: italic; font-weight: 300; color: var(--blue); }
+  .priv-section p,
+  .priv-section li {
+    font-family: var(--fb);
+    font-size: .93rem;
+    line-height: 1.85;
+    color: var(--muted);
+    font-weight: 300;
+  }
+  .priv-section ul { margin: .75rem 0 .75rem 0; }
+  .priv-section li {
+    display: flex;
+    align-items: flex-start;
+    gap: .6rem;
+    margin-bottom: .45rem;
+  }
+  .priv-section li::before {
+    content: '—';
+    color: var(--blue);
+    font-size: .8rem;
+    flex-shrink: 0;
+    margin-top: .15rem;
+  }
+  .priv-section a { color: var(--blue); text-decoration: underline; text-underline-offset: 3px; }
+  .priv-section a:hover { color: var(--blue-hover); }
+  .priv-divider { width: 48px; height: 2px; background: var(--border); margin: 2.5rem 0; }
+
+  .priv-contact-box {
+    background: var(--cream);
+    border-left: 3px solid var(--blue);
+    padding: 1.75rem 2rem;
+    margin-top: 3rem;
+    border-radius: 0 var(--radius) var(--radius) 0;
+  }
+  .priv-contact-box p {
+    font-family: var(--fb);
+    font-size: .9rem;
+    color: var(--slate);
+    line-height: 1.8;
+    font-weight: 300;
+  }
+  .priv-contact-box strong { font-weight: 600; color: var(--navy); }
+  .priv-contact-box a { color: var(--blue); text-decoration: underline; text-underline-offset: 3px; }
+
+  @media (max-width: 640px) {
+    .priv-hero { padding: 5rem 5% 2.5rem; }
+    .priv-body { padding: 3rem 1.25rem 4rem; }
+  }
+</style>
+</head>
+<body>
+
+<!-- ════ NAVBAR ════ -->
+<header id="navbar">
+  <nav class="nav-inner" role="navigation" aria-label="Main navigation">
+    <a href="index.html" class="nav-logo" aria-label="DEM Remodeling Group — Home">
+      <img src="images/logo.png" alt="DEM Remodeling Group logo" width="120" height="48">
+    </a>
+    <ul class="nav-links" role="list">
+      <li><a href="index.html#servicios">Services</a></li>
+      <li><a href="index.html#nosotros">About</a></li>
+      <li><a href="index.html#testimonios">Reviews</a></li>
+      <li><a href="index.html#contacto" class="nav-cta">Free Quote</a></li>
+    </ul>
+    <div class="nav-right">
+      <div class="lang-switch" aria-label="Language selector">
+        <button class="lang-btn active" aria-label="English">EN</button>
+        <span class="lang-sep" aria-hidden="true">/</span>
+        <button class="lang-btn" aria-label="Español">ES</button>
+      </div>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav-links">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+</header>
+
+<!-- Hero -->
+<div class="priv-hero" style="margin-top: 72px;">
+  <div class="priv-hero-content">
+    <p class="eyebrow eyebrow-light">DEM Remodeling Group</p>
+    <h1>Privacy <em>Policy</em></h1>
+    <p class="priv-updated">Last updated: April 2025</p>
+  </div>
+</div>
+
+<main>
+<div class="priv-body">
+
+  <a href="index.html" class="priv-back">
+    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg>
+    Back to home
+  </a>
+
+  <p class="priv-intro">
+    At DEM Remodeling Group, we respect your privacy and are committed to protecting the personal information you share with us. This policy describes how we collect, use, and safeguard your data when you interact with our services.
+  </p>
+
+  <div class="priv-section">
+    <h2>1. Information <em>We Collect</em></h2>
+    <p>We collect information when you:</p>
+    <ul>
+      <li>Fill out the contact form on our website</li>
+      <li>Message us through Facebook Messenger or Instagram Direct</li>
+      <li>Contact us by phone, email, or WhatsApp</li>
+      <li>Request a free quote</li>
+    </ul>
+    <p>The data we may collect includes: full name, email address, phone number, project address, type of service requested, and any project details you choose to share.</p>
+  </div>
+
+  <div class="priv-divider"></div>
+
+  <div class="priv-section">
+    <h2>2. How We <em>Use</em> Your Information</h2>
+    <p>The information we collect is used exclusively to:</p>
+    <ul>
+      <li>Follow up on your quote request</li>
+      <li>Prepare and send personalized service proposals</li>
+      <li>Schedule inspection or installation visits</li>
+      <li>Send relevant information about our services if you have opted in</li>
+      <li>Improve the quality of our customer service</li>
+    </ul>
+    <p>We do not sell, rent, or share your personal information with third parties for commercial purposes.</p>
+  </div>
+
+  <div class="priv-divider"></div>
+
+  <div class="priv-section">
+    <h2>3. Facebook / <em>Meta</em> Integration</h2>
+    <p>We use Meta's Messenger platform to receive and respond to messages from interested customers. When you contact us through Facebook Messenger:</p>
+    <ul>
+      <li>Your Facebook user ID is processed solely to send you a reply</li>
+      <li>Messages are temporarily stored in secure systems to maintain conversation context</li>
+      <li>Conversation data is automatically deleted after 24 hours of inactivity</li>
+      <li>We do not access any other Facebook profile data beyond what is necessary to respond to your inquiry</li>
+    </ul>
+    <p>Use of Messenger is also governed by <a href="https://www.facebook.com/privacy/policy/" target="_blank" rel="noopener noreferrer">Meta's Privacy Policy</a>.</p>
+  </div>
+
+  <div class="priv-divider"></div>
+
+  <div class="priv-section">
+    <h2>4. Data Storage <em>&amp; Security</em></h2>
+    <p>We take reasonable steps to protect your information against unauthorized access, loss, or disclosure. Conversation data is stored on secure servers and automatically deleted after 24 hours of session inactivity.</p>
+    <p>No method of electronic transmission or storage is 100% secure. While we do our best to protect your information, we cannot guarantee absolute security.</p>
+  </div>
+
+  <div class="priv-divider"></div>
+
+  <div class="priv-section">
+    <h2>5. Your <em>Rights</em></h2>
+    <p>You have the right to:</p>
+    <ul>
+      <li>Request access to the personal information we hold about you</li>
+      <li>Request correction of inaccurate data</li>
+      <li>Request deletion of your personal data</li>
+      <li>Opt out of marketing communications at any time</li>
+    </ul>
+    <p>To exercise any of these rights, please contact us using the information at the bottom of this page.</p>
+  </div>
+
+  <div class="priv-divider"></div>
+
+  <div class="priv-section">
+    <h2>6. Cookies &amp; <em>Similar Technologies</em></h2>
+    <p>Our website uses basic cookies (language preference) to improve your browsing experience. We do not use third-party tracking cookies for advertising purposes. You may configure your browser to reject cookies, though this may affect some site functionality.</p>
+  </div>
+
+  <div class="priv-divider"></div>
+
+  <div class="priv-section">
+    <h2>7. Changes to <em>This Policy</em></h2>
+    <p>We may update this Privacy Policy from time to time. The most current version will always be available on this page with the date of last update. We recommend reviewing it periodically.</p>
+  </div>
+
+  <div class="priv-contact-box">
+    <p>
+      <strong>Questions about this policy?</strong><br>
+      You can reach us at any time:<br><br>
+      Email: <a href="mailto:info@demwindowsanddoors.com">info@demwindowsanddoors.com</a><br>
+      Phone: <a href="tel:+17282077911">(728) 207-7911</a><br>
+      Web: <a href="https://demwindowsanddoors.com">demwindowsanddoors.com</a><br><br>
+      <strong>DEM Remodeling Group</strong> — Miami-Dade, Florida, USA
+    </p>
+  </div>
+
+</div>
+</main>
+
+<footer>
+  <div class="footer-top" style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:1rem;">
+    <a href="index.html" aria-label="DEM Remodeling Group — Home">
+      <img src="images/logo.png" alt="DEM Remodeling Group" class="footer-logo" width="120" height="48">
+    </a>
+    <p class="footer-copy">© 2025 DEM Remodeling Group. All rights reserved.</p>
+    <nav aria-label="Footer links">
+      <ul style="display:flex;gap:1.5rem;list-style:none;">
+        <li><a href="index.html#servicios" class="footer-nav" style="font-size:.82rem;color:rgba(255,255,255,.45);transition:color .2s;">Services</a></li>
+        <li><a href="index.html#contacto" class="footer-nav" style="font-size:.82rem;color:rgba(255,255,255,.45);transition:color .2s;">Contact</a></li>
+        <li><a href="privacy.html" style="font-size:.82rem;color:rgba(255,255,255,.7);">Privacy Policy</a></li>
+      </ul>
+    </nav>
+  </div>
+</footer>
+
+<script>
+  // Minimal JS for privacy page — just navbar scroll + mobile menu
+  const nb = document.getElementById('navbar');
+  if (nb) window.addEventListener('scroll', () => nb.classList.toggle('scrolled', window.scrollY > 20), { passive: true });
+  const tog = document.getElementById('nav-toggle');
+  const nls = document.getElementById('nav-links');
+  if (tog && nls) {
+    tog.addEventListener('click', () => {
+      const open = nls.classList.toggle('open');
+      tog.setAttribute('aria-expanded', open.toString());
+    });
+  }
+</script>
+</body>
+</html>
