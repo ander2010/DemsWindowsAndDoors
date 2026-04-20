@@ -301,22 +301,10 @@ document.querySelectorAll('.faq-btn').forEach(btn => {
 });
 
 // ── CONTACT FORM ───────────────────────────────
-// ┌─────────────────────────────────────────────┐
-// │  SETUP INSTRUCTIONS:                        │
-// │  1. Go to https://formspree.io              │
-// │  2. Sign up for free (no credit card)       │
-// │  3. Create a new form                       │
-// │  4. Copy your Form ID (e.g. "xpwzkbvj")    │
-// │  5. Replace YOUR_FORM_ID below with it      │
-// │  Submissions will arrive in your email.     │
-// └─────────────────────────────────────────────┘
-const FORMSPREE_ID = 'mrerlkby';
-const FORMSPREE_URL = `https://formspree.io/f/${FORMSPREE_ID}`;
-
-const form       = document.getElementById('contact-form');
-const submitBtn  = document.getElementById('submit-btn');
-const btnText    = submitBtn?.querySelector('.btn-text');
-const btnLoading = submitBtn?.querySelector('.btn-loading');
+const form        = document.getElementById('contact-form');
+const submitBtn   = document.getElementById('submit-btn');
+const btnText     = submitBtn?.querySelector('.btn-text');
+const btnLoading  = submitBtn?.querySelector('.btn-loading');
 const formSuccess = document.getElementById('form-success');
 
 function validateForm() {
@@ -329,7 +317,6 @@ function validateForm() {
   const nameError  = nameField?.nextElementSibling;
   const emailError = emailField?.nextElementSibling;
 
-  // Reset errors
   [nameField, emailField].forEach(f => { if (f) f.classList.remove('error'); });
   [nameError, emailError].forEach(e => { if (e) e.textContent = ''; });
 
@@ -349,49 +336,29 @@ function validateForm() {
   return valid;
 }
 
-function setLoading(loading) {
-  if (!submitBtn) return;
-  submitBtn.disabled = loading;
-  if (btnText)    btnText.hidden    = loading;
-  if (btnLoading) btnLoading.hidden = !loading;
+if (form) {
+  form.addEventListener('submit', e => {
+    if (!validateForm()) {
+      e.preventDefault();
+      return;
+    }
+    // Valid — let the form POST naturally to Formspree
+    if (btnText)    btnText.hidden    = true;
+    if (btnLoading) btnLoading.hidden = false;
+    if (submitBtn)  submitBtn.disabled = true;
+  });
 }
 
-if (form) {
-  form.addEventListener('submit', async e => {
-    e.preventDefault();
-    if (!validateForm()) return;
-
-    setLoading(true);
-
-    try {
-      if (FORMSPREE_ID === 'YOUR_FORM_ID') {
-        // Demo mode: simulate success when ID not set
-        await new Promise(r => setTimeout(r, 1200));
-        if (formSuccess) { formSuccess.hidden = false; formSuccess.scrollIntoView({ behavior: 'smooth', block: 'nearest' }); }
-        form.reset();
-      } else {
-        const data = new FormData(form);
-        const res  = await fetch(FORMSPREE_URL, {
-          method: 'POST',
-          body: data,
-          headers: { 'Accept': 'application/json' }
-        });
-        if (res.ok) {
-          if (formSuccess) { formSuccess.hidden = false; formSuccess.scrollIntoView({ behavior: 'smooth', block: 'nearest' }); }
-          form.reset();
-        } else {
-          throw new Error('Server error');
-        }
-      }
-    } catch {
-      const lang = localStorage.getItem('dem-lang') || 'en';
-      alert(lang === 'es'
-        ? 'Hubo un error al enviar. Por favor llámanos al (728) 207-7911.'
-        : 'There was an error sending. Please call us at (728) 207-7911.');
-    } finally {
-      setLoading(false);
-    }
-  });
+// Show inline success if redirected back with ?sent=1
+if (window.location.hash.includes('sent=1') || window.location.search.includes('sent=1')) {
+  if (formSuccess) {
+    formSuccess.hidden = false;
+    setTimeout(() => {
+      formSuccess.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    }, 300);
+  }
+  // Clean URL without reloading
+  history.replaceState(null, '', window.location.pathname + '#contact');
 }
 
 // ── INIT ──────────────────────────────────────

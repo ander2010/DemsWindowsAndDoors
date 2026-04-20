@@ -683,7 +683,9 @@
          3. Replace YOUR_FORM_ID below with your actual ID
          4. Done — submissions go directly to your email
     ═══════════════════ -->
-    <form id="contact-form" novalidate>
+    <form id="contact-form" action="https://formspree.io/f/mrerlkby" method="POST" novalidate>
+      <input type="hidden" name="_subject" value="New Quote Request — DEM Windows &amp; Doors">
+      <input type="hidden" name="_next" value="https://demwindowsanddoors.com/#contact?sent=1">
       <div class="form-row">
         <div class="form-group">
           <label for="nombre" data-i18n="f_name">Name</label>
